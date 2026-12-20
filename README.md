@@ -1,30 +1,11 @@
-<h1 align="center">Hi, I'm Zakaria Soualah Mohammed</h1>
-<h3 align="center">AI Engineer · Research-minded · NLP, LLMs & Explainable AI</h3>
- 
+I'm an AI Engineer with a strong pull toward research. I like understanding *why* models work (and where they break), then turning that understanding into systems that hold up in practice. I studied at **ESI (École nationale Supérieure d'Informatique)** and **Université Paris-Saclay**, with a few years of software engineering before that, so I care about both the math and the code.
+
 <p align="center">
   <a href="https://linkedin.com/in/soualahmohammedzakaria" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="32" width="32"/></a>&nbsp;&nbsp;
   <a href="https://kaggle.com/smzakaria17" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="32" width="32"/></a>&nbsp;&nbsp;
   <a href="https://www.leetcode.com/zaky_17" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="32" width="32"/></a>&nbsp;&nbsp;
   <a href="mailto:mz_soualahmohammed@esi.dz"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" height="32" width="32"/></a>
 </p>
- 
----
- 
-## About me
- 
-I'm an AI Engineer with a strong pull toward research. I like understanding *why* models work (and where they break), then turning that understanding into systems that hold up in practice. I studied at **ESI (École nationale Supérieure d'Informatique)** and **Université Paris-Saclay**, with a few years of software engineering before that, so I care about both the math and the code.
- 
-- Focused on **NLP, Large Language Models and Explainable AI**
-- Enjoy **reproducing papers**, building models **from scratch**, and running careful evaluations
-- Open to **research collaborations**, reading groups and open-source AI work
- 
-## Research interests
- 
-| Area | What I'm curious about |
-|---|---|
-| **Natural Language Processing** | Representation learning, retrieval with embeddings, multilingual and domain-specific NLP |
-| **Large Language Models** | How LMs acquire their properties, small LMs as research testbeds, reasoning and evaluation |
-| **Explainable AI** | Interpretability of language models, understanding model behavior and failure modes, trustworthy AI |
  
 ## GitHub stats
  
